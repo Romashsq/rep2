@@ -1,0 +1,193 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* --- ШАПКА --- */
+
+header {
+    background-color: #b30000;
+    padding: 16px 40px;
+}
+
+header h1 {
+    color: #fff;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+/* --- НАВИГАЦИЯ --- */
+
+#nav {
+    background-color: #800000;
+    padding: 10px 40px;
+}
+
+#nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+#nav a:hover {
+    text-decoration: underline;
+}
+
+/* --- ОСНОВНОЙ КОНТЕНТ --- */
+
+#content {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    color: #b30000;
+    font-size: 22px;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #b30000;
+    padding-bottom: 4px;
+}
+
+h3 {
+    color: #333;
+    font-size: 18px;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+a {
+    color: #b30000;
+}
+
+/* --- ФОТО И ТАБЛИЦА НА ГЛАВНОЙ --- */
+
+.profile-block {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    margin-top: 20px;
+}
+
+.foto {
+    width: 280px;
+    border: 3px solid #b30000;
+    display: block;
+}
+
+#bio-table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+#bio-table td {
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+}
+
+#bio-table tr:nth-child(even) {
+    background-color: #fdeaea;
+}
+
+#bio-table td:first-child {
+    font-weight: bold;
+    background-color: #f0f0f0;
+    width: 160px;
+}
+
+/* --- ГАЛЕРЕЯ --- */
+
+.galereya-item {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 16px;
+    margin-bottom: 20px;
+}
+
+.galereya-item img {
+    width: 300px;
+    border: 2px solid #b30000;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* --- КОНТАКТЫ --- */
+
+address {
+    font-style: normal;
+    background-color: #fff;
+    border-left: 4px solid #b30000;
+    padding: 10px 16px;
+    margin: 10px 0;
+}
+
+address a {
+    color: #b30000;
+}
+
+/* --- ФОРМА --- */
+
+#forma {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    max-width: 500px;
+    margin-top: 10px;
+}
+
+#forma label {
+    display: block;
+    font-weight: bold;
+    margin-top: 14px;
+    margin-bottom: 4px;
+}
+
+#forma input[type="text"],
+#forma input[type="email"],
+#forma textarea {
+    width: 100%;
+    padding: 7px 10px;
+    border: 1px solid #bbb;
+    font-size: 15px;
+}
+
+#forma input[type="submit"] {
+    margin-top: 14px;
+    background-color: #b30000;
+    color: #fff;
+    border: none;
+    padding: 9px 24px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#forma input[type="submit"]:hover {
+    background-color: #800000;
+}
+
+/* --- ПОДВАЛ --- */
+
+footer {
+    background-color: #333;
+    color: #aaa;
+    text-align: center;
+    padding: 14px;
+    margin-top: 40px;
+    font-size: 13px;
+}
